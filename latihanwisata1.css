@@ -1,0 +1,121 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+}
+
+h1 {
+    color: pink;
+    text-align: center;
+    padding-top: 50px;
+    padding: 10px;
+}
+
+h2 {
+    text-indent: 50px;
+    color: black;
+}
+
+h3 {
+    text-indent: 25px;
+    color: black;
+}
+p {
+    color: black;
+    padding: 10px;
+}
+
+.pertama{
+    color: blue;
+    font-style: italic;
+}
+
+header{
+    background-color: palevioletred
+}
+
+nav{
+    background-color: pink;
+    padding: 50px;
+}
+
+header>p{
+    color: white;
+    text-align:center;
+    padding-bottom: 50px;
+}
+
+header > nav {
+    color: antiquewhite
+}
+
+li>a{
+    color:palevioletred;
+    text-decoration: none;
+}
+
+li {
+    text-align: center;
+    list-style: none;
+
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+nav > ul{
+    display: flex;
+    justify-content: space-around;
+}
+
+nav li {
+    list-style: none;
+}
+main{
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+}
+
+.card {
+    background-color: aqua;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+main {
+    display: flex;
+    gap: 50px;
+    margin: 30px;
+}
+
+#content {
+    flex: 3;
+    box-shadow: 5px 15px 15px 9px rgb(0,0,0,0.20);
+    border-radius: 12px;
+    background-color: palevioletred;
+}
+
+aside {
+    flex: 1;
+    box-shadow: 5px 15px 15px 9px rgb(0,0,0,0.20);
+    border-radius: 12px;
+    background-color: pink;
+    text-align: center;
+    padding: 50px;
+}
+
+img {
+    padding: 25px;
+   
+}
+
+
